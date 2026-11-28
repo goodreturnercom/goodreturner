@@ -1,0 +1,16 @@
+
+=============================================
+
+run locally
+
+in terminal: npm start
+
+localhost:8080
+
+=============================================
+
+re-deploy to https://goodreturner.fly.dev/
+
+fly from terminal: fly deploy
+
+=============================================
